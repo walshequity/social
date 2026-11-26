@@ -1,6 +1,17 @@
 {
- "updated": "2026-11-21T00:25:08+00:00",
+ "updated": "2026-11-26T02:03:18+00:00",
  "posts": [
+  {
+   "date": "2026-11-26",
+   "order": 1,
+   "slot": "Florida",
+   "sourceName": "Florida Association of Counties; FL Dept. of Revenue; Walsh Equity analysis",
+   "publishAt": "2026-11-26T12:15:00-05:00",
+   "headline": "Amendment 3 leaves the deepest county budget holes in Pasco, Seminole, Brevard and Volusia.",
+   "summary": "Estimated 2028-29 county revenue loss equals about 45% of 2024 county property-tax revenue in Pasco and 36% to 37% in Seminole, Brevard and Volusia, against 18.5% in Miami-Dade. Non-homestead property pays most of any millage increase.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-11-26/option-2-county-budget-holes.png",
+   "alt": "Scatter chart of 16 Florida counties: Amendment 3 county revenue loss as a share of 2024 property-tax revenue against non-homestead share of county taxes. Pasco 45%, Seminole 37%, Brevard and Volusia 36%, Miami-Dade 18.5%."
+  },
   {
    "date": "2026-11-24",
    "order": 1,
