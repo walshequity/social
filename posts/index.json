@@ -1,6 +1,17 @@
 {
- "updated": "2026-11-26T02:03:18+00:00",
+ "updated": "2026-11-27T14:42:40+00:00",
  "posts": [
+  {
+   "date": "2026-11-27",
+   "order": 1,
+   "slot": "Florida",
+   "sourceName": "U.S. Census Bureau Building Permits Survey; Walsh Equity analysis",
+   "publishAt": "2026-11-27T12:15:00-05:00",
+   "headline": "South Florida now holds a third of Florida's apartment permits.",
+   "summary": "Miami-Fort Lauderdale-West Palm Beach's share of 5+ unit permits across 12 Florida metros rose from 27% to 33% from January to September 2026 versus 2025, while Orlando's fell from 24% to 14% and Port St. Lucie's rose from 1% to 4%.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-11-27/option-2-fl-permit-share.png",
+   "alt": "Animated scatter chart of each Florida metro's share of 5+ unit permits in 2025 against 2026: Miami metro 27% to 33%, Orlando 24% to 14%, Port St. Lucie 1% to 4%."
+  },
   {
    "date": "2026-11-26",
    "order": 1,
