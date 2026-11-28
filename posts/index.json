@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-27T14:42:40+00:00",
+ "updated": "2026-11-28T00:44:53+00:00",
  "posts": [
+  {
+   "date": "2026-11-28",
+   "order": 1,
+   "slot": "National",
+   "headline": "The headline fell. Apartments didn't.",
+   "summary": "Trepp's overall CMBS delinquency rate fell 15 bps to 7.87% in October 2026, mostly because one $975 million showroom loan cured. The multifamily rate rose to 8.09%, the highest since 2015, from 7.12% a year ago and 3.24% two years ago.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-11-28/walshlogic-2026-11-28-water-kept-rising.png",
+   "alt": "Engraved pier piling with a tide gauge marked in percent, water standing at 8.09 with gold marks below at Oct '25 (7.12%) and Oct '24 (3.24%), and a channel buoy floating to the left. Callouts: 7.87% all CMBS, down 15 bps in October; $975M showroom loan cured, most of the drop; 0.96% Freddie K-Series, up from 0.55% in May; 8.09% apartments, highest since 2015; 7.12% a year ago, 3.24% two years ago; $398M newly late, $211M cured. Takeaway: One loan moved the headline. The water kept rising.",
+   "sourceName": "Trepp CMBS delinquency reports, October 2026, via Multifamily Dive, Connect CRE, CRE Daily and Yield PRO; WalshLogic analysis",
+   "sourceUrl": "https://www.multifamilydive.com/news/apartment-cmbs-delinquency-servicing-rate/874321/",
+   "publishAt": "2026-11-28T09:00:00-05:00"
+  },
   {
    "date": "2026-11-27",
    "order": 1,
