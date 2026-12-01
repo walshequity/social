@@ -1,6 +1,17 @@
 {
- "updated": "2026-11-30T13:53:41+00:00",
+ "updated": "2026-12-01T14:07:06+00:00",
  "posts": [
+  {
+   "date": "2026-12-06",
+   "order": 1,
+   "slot": "National",
+   "sourceName": "Apartment List; U.S. Census Bureau; Walsh Equity analysis",
+   "publishAt": "2026-12-06T20:30:00-05:00",
+   "headline": "The most new apartments, the weakest rents.",
+   "summary": "In the 30 largest U.S. metros, the 10 that permitted the most apartments per resident in 2025 saw rents fall in eight, with a median change of -1.5% in October. In the other 20, rents fell in seven and the median rose 0.9%. U.S. rents were up 0.1%.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-06/option-1-us-permits-vs-rents-scatter.png",
+   "alt": "Animated scatter chart of October 2026 rent change against 2025 apartment permits per 1,000 residents in the 30 largest U.S. metros. Orlando and Austin permitted the most, about 4.5 per 1,000, with rents down 1.1%; Detroit and Chicago permitted under one per 1,000 with rents up 3.8% and 2.9%; San Francisco up 13.1%."
+  },
   {
    "date": "2026-12-04",
    "order": 1,
