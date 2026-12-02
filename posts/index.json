@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:02:38+00:00",
+ "updated": "2026-12-02T14:03:36+00:00",
  "posts": [
   {
    "date": "2026-12-10",
@@ -88,6 +88,17 @@
    "summary": "Texas jobs rose 1.1% year over year in September while rents fell 1.5% in October. Dallas, Houston, Austin and San Antonio all added jobs and all saw rents fall; Midland led job growth at 2.3% with rents down 2.0%.",
    "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-01/option-1-tx-rents-vs-jobs-scatter.png",
    "alt": "Animated scatter chart of rent change against job growth in 14 Texas markets: the four largest metros added 0.4% to 1.1% jobs with rents down 0.6% to 3.5%; Midland +2.3% jobs, rents -2.0%; Amarillo -0.3% jobs, rents +7.3%."
+  },
+  {
+   "date": "2026-11-29",
+   "order": 1,
+   "slot": "Florida",
+   "sourceName": "Florida Association of Counties; Florida Legislature EDR; Walsh Equity analysis",
+   "publishAt": "2026-11-29T20:30:00-05:00",
+   "headline": "If Florida counties raise millage to replace Amendment 3 losses, rentals pay most of it.",
+   "summary": "Fully replacing the FY2028-29 loss with millage would take county rates 15% (Miami-Dade) to 47% (Pasco) higher in 16 large counties. Non-homestead property would pay $67 to $89 of every $100 raised, most in Osceola and Polk.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-11-29/option-2-backfill-millage-scatter.png",
+   "alt": "Scatter chart of 16 Florida counties: millage increase needed to replace the Amendment 3 loss against non-homestead dollars paid per $100 raised. Pasco +47%, Seminole and Brevard +36%, Osceola $89, Polk $85, Palm Beach $67."
   },
   {
    "date": "2026-11-28",
