@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-01T14:08:03+00:00",
+ "updated": "2026-12-02T14:03:36+00:00",
  "posts": [
+  {
+   "date": "2026-12-10",
+   "order": 1,
+   "slot": "Florida",
+   "sourceName": "Florida Realtors; Miami Realtors; RASM; Apartment List; Walsh Equity analysis",
+   "publishAt": "2026-12-10T12:15:00-05:00",
+   "headline": "Florida condo supply is easing. It is still well above 2019.",
+   "summary": "Florida had 8.0 months of condo-townhouse supply in October 2026, down from 9.3 a year earlier but above the roughly 5.5 months of October 2019. Six of seven reporting counties remain above their 2019 levels, led by Broward at 10.6 months.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-10/option-1-fl-condo-supply-scatter.png",
+   "alt": "Animated scatter chart of condo-townhouse months of supply by Florida county, October 2026 against October 2019, with rings for October 2025. Most counties sit above the same-as-2019 line."
+  },
+  {
+   "date": "2026-12-09",
+   "slot": "Texas",
+   "sourceName": "Apartment List; BLS; Walsh Equity analysis",
+   "publishAt": "2026-12-09T12:15:00-05:00",
+   "order": 1,
+   "headline": "Texas added jobs over the past year. Rents still fell in most of its markets.",
+   "summary": "Texas jobs rose 1.1% year over year in September while rents fell 1.5% in October. Dallas, Houston, Austin and San Antonio all added jobs and all saw rents fall; Midland led job growth at 2.3% with rents down 2.0%.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-09/option-2-tx-rents-vs-jobs-scatter.png",
+   "alt": "Animated scatter chart of rent change against job growth in 14 Texas markets: the four largest metros added 0.4% to 1.1% jobs with rents down 0.6% to 3.5%; Midland +2.3% jobs, rents -2.0%; Amarillo -0.3% jobs, rents +7.3%."
+  },
+  {
+   "date": "2026-12-08",
+   "order": 1,
+   "slot": "National",
+   "sourceName": "U.S. Census Bureau; Apartment List; Walsh Equity analysis",
+   "publishAt": "2026-12-08T12:15:00-05:00",
+   "headline": "Rental vacancy is the highest since 2014. Rents just turned up.",
+   "summary": "The Census Bureau put U.S. rental vacancy at 7.6% in Q3 2026, up from 7.1% a year earlier. Apartment List had national rents up 0.1% year over year in October, the first gain since mid-2023, while 32% of listings offered concessions.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-08/option-1-us-rental-vacancy-line.png",
+   "alt": "Animated line chart of the U.S. rental vacancy rate by quarter from 2017 to Q3 2026: a low of 5.6% in late 2021, rising to 7.6% in Q3 2026, above the 2018-19 average of 6.8%."
+  },
   {
    "date": "2026-12-06",
    "order": 1,
