@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-02T14:02:38+00:00",
+ "updated": "2026-12-07T14:04:39+00:00",
  "posts": [
+  {
+   "date": "2026-12-13",
+   "order": 1,
+   "slot": "National",
+   "sourceName": "BLS; Apartment List; U.S. Census Bureau; Walsh Equity analysis",
+   "publishAt": "2026-12-13T20:30:00-05:00",
+   "headline": "More jobs, lower rents in 7 of the top 10.",
+   "summary": "Of the 10 largest-metro job gainers from October 2025 to October 2026, rents fell in seven. Only Minneapolis (+1.9%), San Diego (+0.8%) and St. Louis (+0.7%) saw rents rise. U.S. jobs rose 0.6%.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-13/option-2-us-fastest-hirers-bars.png",
+   "alt": "Animated paired bar chart of the 10 fastest-hiring large U.S. metros, showing job growth from +2.1% in Charlotte to +1.2% in Tampa beside October 2026 rent change, which is negative for Charlotte, Las Vegas, Austin, Orlando, Dallas, Houston and Tampa and positive for Minneapolis, St. Louis and San Diego."
+  },
+  {
+   "date": "2026-12-11",
+   "order": 1,
+   "slot": "National",
+   "sourceName": "Apartment List; U.S. Census Bureau; Walsh Equity analysis",
+   "publishAt": "2026-12-11T12:15:00-05:00",
+   "headline": "Where builders went big, rents went backward.",
+   "summary": "The 10 heaviest apartment builders among the 30 largest U.S. metros issued 51% of 2025 permits and had a median rent change of -1.5% in October. The other 20 metros had a median of +0.9%.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-11/option-1-us-builders-vs-rest-strip.png",
+   "alt": "Animated strip chart of October 2026 rent change in the 30 largest U.S. metros, split into the 10 that permitted the most apartments per resident in 2025 (median -1.5%) and the other 20 (median +0.9%), with San Francisco +13.1%, Detroit +3.8%, Las Vegas -2.4% and San Antonio -3.8% labeled."
+  },
   {
    "date": "2026-12-10",
    "order": 1,
