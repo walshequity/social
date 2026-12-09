@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-07T14:05:38+00:00",
+ "updated": "2026-12-09T13:47:28+00:00",
  "posts": [
+  {
+   "date": "2026-12-17",
+   "order": 1,
+   "slot": "Florida",
+   "sourceName": "U.S. Census Bureau ACS; Apartment List; Walsh Equity analysis",
+   "publishAt": "2026-12-17T12:15:00-05:00",
+   "headline": "Florida rents are high. Renter incomes are not.",
+   "summary": "Florida's 2025 median gross rent was $1,866, $309 above the U.S., while its median renter income of $60,280 was only $3,232 higher. 61.3% of Florida renters pay 30% or more of income on rent, against 51.8% nationally.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-17/option-1-fl-rent-vs-income-scatter.png",
+   "alt": "Animated scatter chart of 2025 median gross rent against median renter household income in 19 Florida metros, with lines where rent equals 30% and 40% of income. Miami, Port St. Lucie, Deltona and Gainesville sit near or above the 40% line; Florida and the U.S. shown as diamonds."
+  },
+  {
+   "date": "2026-12-15",
+   "order": 1,
+   "slot": "Georgia",
+   "sourceName": "Apartment List; U.S. Census Bureau; Walsh Equity analysis",
+   "publishAt": "2026-12-15T12:15:00-05:00",
+   "headline": "Savannah built the most. Its rents fell the most.",
+   "summary": "Savannah permitted 4.7 apartment units per 1,000 residents in 2025, the most in Georgia, and its rents fell 4.5% in November. Columbus permitted 30 units and its rents rose 6.3%. Georgia rents were up 0.1%.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-15/option-1-ga-permits-vs-rents-scatter.png",
+   "alt": "Animated scatter chart of November 2026 rent change against 2025 apartment permits per 1,000 residents in seven Georgia markets. Columbus +6.3% and Augusta +2.5% built little; Savannah built the most and fell 4.5%; Atlanta +0.3% in the middle."
+  },
   {
    "date": "2026-12-13",
    "order": 1,
