@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-09T13:45:59+00:00",
+ "updated": "2026-12-16T19:16:59+00:00",
  "posts": [
+  {
+   "date": "2026-12-18",
+   "order": 1,
+   "slot": "National",
+   "sourceName": "BLS; Apartment List; Walsh Equity analysis",
+   "publishAt": "2026-12-18T12:15:00-05:00",
+   "summary": "In the 30 largest U.S. metros, rents fell from October 2025 to October 2026 in 7 of the 10 adding jobs fastest, led by Charlotte (jobs +2.1%, rent -1.8%). Pittsburgh lost jobs and rents rose 1.4%. In 23 of the 30, rent moved against hiring. U.S. jobs rose 0.6%.",
+   "headline": "In 23 of the 30 largest metros, rent moved against hiring.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-18/option-2-us-jobs-rents-quadrant.png",
+   "alt": "Animated four-box infographic sorting the 30 largest U.S. metros by job growth above or below the U.S. 0.6% and by rising or falling rent, October 2026. 12 faster hirers saw rents fall, 11 slower hirers saw rents rise, 4 faster hirers saw rents rise and 3 slower hirers saw rents fall."
+  },
   {
    "date": "2026-12-17",
    "order": 1,
@@ -11,6 +22,17 @@
    "summary": "Florida's 2025 median gross rent was $1,866, $309 above the U.S., while its median renter income of $60,280 was only $3,232 higher. 61.3% of Florida renters pay 30% or more of income on rent, against 51.8% nationally.",
    "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-17/option-1-fl-rent-vs-income-scatter.png",
    "alt": "Animated scatter chart of 2025 median gross rent against median renter household income in 19 Florida metros, with lines where rent equals 30% and 40% of income. Miami, Port St. Lucie, Deltona and Gainesville sit near or above the 40% line; Florida and the U.S. shown as diamonds."
+  },
+  {
+   "date": "2026-12-16",
+   "order": 1,
+   "slot": "National",
+   "sourceName": "Apartment List; U.S. Census Bureau; Walsh Equity analysis",
+   "publishAt": "2026-12-16T14:35:00-05:00",
+   "summary": "U.S. asking rents were up 0.5% from a year earlier in November, but 33% of apartment properties were offering concessions on new leases, up from 30%, and units took 38 days to lease. One free month on a 12-month lease cuts effective rent by 8.3%.",
+   "headline": "Asking rents are up 0.5%. One free month takes 8.3% back.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-16/option-1-us-lease-math-infographic.png",
+   "alt": "Animated infographic of a 12-month lease with the twelfth month marked free, followed by bars comparing the 0.5% year-over-year rise in U.S. asking rent with the 8.3% effective rent cut from one free month. Tiles show 33% of properties offering concessions, 38 days to lease and 7.6% rental vacancy."
   },
   {
    "date": "2026-12-15",
