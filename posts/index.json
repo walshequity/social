@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-16T19:17:55+00:00",
+ "updated": "2026-12-19T00:23:03+00:00",
  "posts": [
+  {
+   "date": "2026-12-19",
+   "order": 1,
+   "slot": "National",
+   "headline": "Which way the wind blows",
+   "summary": "The nine largest apartment REITs sold $3.31 billion of apartments through Q3 2026, up 26.1%, while buying $817 million, down from $3.21 billion a year earlier. Camden made about 92% of the purchases; the other eight bought about $62 million combined.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-19/walshlogic-2026-12-19-which-way-wind.png",
+   "alt": "Pen-and-ink illustration of a weathervane with an arrow, compass arms and balls on a louvered cupola atop a shingled roof, with wind streaks. Gold callouts: $3.31B sold through Q3, up 26.1% from $2.62B; $817M bought, down from $3.21B; $1.68B of sales by Camden, including a $1.63B sale; 92% of buying was Camden, other eight about $62M; 494,371 units owned by the nine REITs; October U.S. apartment sales $7.6B, down 43%, prices down 6.3%.",
+   "sourceName": "Trepp (via CRE Daily, WRE News, Connect CRE); MSCI Real Assets via Multifamily Dive; WalshLogic analysis",
+   "sourceUrl": "https://www.credaily.com/?p=225512",
+   "publishAt": "2026-12-19T09:00:00-05:00"
+  },
   {
    "date": "2026-12-18",
    "order": 1,
