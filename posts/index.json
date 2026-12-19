@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-19T00:22:11+00:00",
+ "updated": "2026-12-19T14:37:17+00:00",
  "posts": [
+  {
+   "date": "2026-12-20",
+   "order": 1,
+   "slot": "National",
+   "sourceName": "Apartment List; U.S. Census Bureau; Walsh Equity analysis",
+   "publishAt": "2026-12-20T20:30:00-05:00",
+   "summary": "All 12 states with falling apartment rents in November 2026 were in the South or the West. Six of the 10 states that permitted the most apartments per resident in 2025 had falling rents. Population-weighted rents rose 2.8% in the Northeast and 0.1% in the South, where rental vacancy was 9.2%.",
+   "headline": "Rents are rising in the Northeast and Midwest. The South is flat.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-20/option-2-us-regions-rent-tile-map.png",
+   "alt": "Animated tile map of the U.S. with each state colored by November 2026 rent change; every state with falling rents is in the South or the West. Region tiles: Northeast +2.8% with 6.2% vacancy, Midwest +2.3% with 7.1%, South +0.1% with 9.2%, West +1.8% with 6.7%."
+  },
   {
    "date": "2026-12-19",
    "order": 1,
