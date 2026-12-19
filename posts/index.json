@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-19T14:38:12+00:00",
+ "updated": "2026-12-19T14:51:20+00:00",
  "posts": [
+  {
+   "date": "2026-12-25",
+   "order": 1,
+   "slot": "National",
+   "sourceName": "U.S. Census Bureau; Apartment List; Walsh Equity analysis",
+   "publishAt": "2026-12-25T12:15:00-05:00",
+   "summary": "U.S. apartment completions (5+ unit buildings) averaged 406,000 a year over the 12 months to November 2026, down 32% from the January 2025 peak, and units under construction fell 31% from a July 2023 high to 686,000. Starts are up 28% from their low and have outpaced completions since August. Apartment List vacancy is 6.9%.",
+   "headline": "Apartment deliveries are down a third. Starts are climbing back.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-25/option-1-us-starts-vs-completions-line.png",
+   "alt": "Animated line chart of U.S. apartment starts and completions in 5+ unit buildings, 12-month averages, December 2022 to November 2026. Completions peak at 594,000 in January 2025 and fall to 406,000; starts bottom at 333,000 in February 2025 and rise to 425,000, passing completions in August 2026."
+  },
+  {
+   "date": "2026-12-24",
+   "order": 1,
+   "slot": "National",
+   "sourceName": "Apartment List; U.S. Census Bureau; Walsh Equity analysis",
+   "publishAt": "2026-12-24T12:15:00-05:00",
+   "summary": "In 2026, Apartment List's national vacancy index peaked at 7.3% in February and rent growth bottomed at -1.6% in April. Units under construction bottomed in May, starts passed completions in August, and rents turned positive in October, reaching +0.5% in November with vacancy at 6.9%. A third of properties still offered concessions.",
+   "headline": "2026 was the year the apartment market turned.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-24/option-2-us-2026-timeline.png",
+   "alt": "Animated 2026 timeline of the U.S. apartment market: vacancy peaks at 7.3% in February, rent growth bottoms at -1.6% in April, units under construction bottom in May, starts pass completions in August, Census rental vacancy hits 7.6% in Q3, rents turn positive in October, and rents are up 0.5% in November."
+  },
+  {
+   "date": "2026-12-23",
+   "order": 1,
+   "slot": "National",
+   "sourceName": "Apartment List; U.S. Census Bureau; Walsh Equity analysis",
+   "publishAt": "2026-12-23T12:15:00-05:00",
+   "summary": "All 12 states with falling apartment rents in November 2026 were in the South or the West. Six of the 10 states that permitted the most apartments per resident in 2025 had falling rents. Population-weighted rents rose 2.8% in the Northeast and 0.1% in the South, where rental vacancy was 9.2%.",
+   "headline": "The states permitting the most apartments have the softest rents.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-23/option-1-us-states-permits-vs-rents-scatter.png",
+   "alt": "Animated scatter chart of 2025 apartment permits per 1,000 residents against November 2026 rent change for 49 states and D.C., colored by Census region. Florida, Utah, Colorado and Arizona sit lower right with falling rents; Idaho (+7.2%) and New York (+5.2%) sit at the top."
+  },
+  {
+   "date": "2026-12-22",
+   "order": 1,
+   "slot": "National",
+   "sourceName": "U.S. Census Bureau; Apartment List; Walsh Equity analysis",
+   "publishAt": "2026-12-22T12:15:00-05:00",
+   "summary": "U.S. apartment completions (5+ unit buildings) averaged 406,000 a year over the 12 months to November 2026, down 32% from the January 2025 peak, and units under construction fell 31% from a July 2023 high to 686,000. Starts are up 28% from their low and have outpaced completions since August. Apartment List vacancy is 6.9%.",
+   "headline": "The apartment building boom is over. Starts are turning back up.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-22/option-2-us-pipeline-infographic.png",
+   "alt": "Animated infographic with four cards: units under construction down 31% to 686,000 from 1,001,000 in July 2023; completions down 32% to 406,000 a year; starts up 28% to 425,000 a year from a 333,000 low; Apartment List vacancy 6.9%, down from 7.3% in February."
+  },
   {
    "date": "2026-12-20",
    "order": 1,
