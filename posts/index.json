@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:51:20+00:00",
+ "updated": "2026-12-21T00:22:03+00:00",
  "posts": [
   {
    "date": "2026-12-25",
@@ -44,6 +44,18 @@
    "headline": "The apartment building boom is over. Starts are turning back up.",
    "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-22/option-2-us-pipeline-infographic.png",
    "alt": "Animated infographic with four cards: units under construction down 31% to 686,000 from 1,001,000 in July 2023; completions down 32% to 406,000 a year; starts up 28% to 425,000 a year from a 333,000 low; Apartment List vacancy 6.9%, down from 7.3% in February."
+  },
+  {
+   "date": "2026-12-21",
+   "order": 1,
+   "slot": "National",
+   "headline": "One big ship, a quiet harbor.",
+   "summary": "U.S. apartment sales reached $207.6 billion through November, up 43%, but excluding entity-level deals they were $134.5 billion, down 8%. November sales were $8.7 billion, down 47%, with prices down 6.7% and cap rates up 20 basis points.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-21/walshlogic-2026-12-21-quiet-harbor.png",
+   "alt": "Pen-and-ink harbor: a large container ship labelled with 2026 apartment sales of $207.6B (up 43%), about $73.1B of entity-level deals, and $134.5B (down 8%) without them; beside it a lone sailboat at a mostly empty pier with November single-asset sales of $6.9B (down 40%), a November total of $8.7B (down 47%), and a buoy noting prices down 6.7% and cap rates up 20 bps.",
+   "sourceName": "MSCI Real Assets via Multifamily Dive, GSM Global News, Bisnow; WalshLogic analysis",
+   "sourceUrl": "https://www.multifamilydive.com/news/msci-apartment-sales-cap-rates/886353/",
+   "publishAt": "2026-12-21T12:15:00-05:00"
   },
   {
    "date": "2026-12-20",
