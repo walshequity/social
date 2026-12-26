@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-21T00:22:03+00:00",
+ "updated": "2026-12-26T00:22:53+00:00",
  "posts": [
+  {
+   "date": "2026-12-26",
+   "order": 1,
+   "slot": "National",
+   "headline": "The renewal is the anchor.",
+   "summary": "56% of U.S. apartment households with a lease ending in Q3 renewed, 5 points above the 2015-19 average. At MAA renewal rents rose 5.3% while new-lease rents fell 6.0%, leaving the blended rate up just 0.4%; at Camden renewals rose 3.6% and new leases fell 2.0%.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-26/walshlogic-2026-12-26-renewal-anchor.png",
+   "alt": "Pen-and-ink anchor hanging by a chain from a rowboat and dug into the seabed. Left side, who stays: 56% of expiring Q3 leases renewed, 5 points above the 2015-19 average; MAA renewals up 5.3%; Camden renewals up 3.6%; median cost to move $3,670. Right side, who's new: MAA blended lease rate up 0.4%; MAA new leases down 6.0%; Camden new leases down 2.0%.",
+   "sourceName": "RealPage via CRE Daily; MAA Q3 2026 results; Camden via Multifamily Dive; Harvard JCHS via CRE Daily; WalshLogic analysis",
+   "sourceUrl": "https://www.credaily.com/briefs/renewal-rents-carry-landlords-but-the-cushion-is-thinning/",
+   "publishAt": "2026-12-26T09:00:00-05:00"
+  },
   {
    "date": "2026-12-25",
    "order": 1,
