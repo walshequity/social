@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:33:30+00:00",
+ "updated": "2026-12-27T06:12:21+00:00",
  "posts": [
   {
    "date": "2027-01-01",
@@ -11,6 +11,17 @@
    "headline": "2026 was the year the apartment market turned.",
    "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2027-01-01/option-2-us-2026-timeline.png",
    "alt": "Animated 2026 timeline of the U.S. apartment market: vacancy peaks at 7.3% in February, rent growth bottoms at -1.6% in April, units under construction bottom in May, starts pass completions in August, Census rental vacancy hits 7.6% in Q3, rents turn positive in October, and rents are up 0.5% in November."
+  },
+  {
+   "date": "2026-12-31",
+   "order": 1,
+   "slot": "National",
+   "sourceName": "U.S. Census Bureau; Apartment List; NAR; Freddie Mac; Walsh Equity analysis",
+   "publishAt": "2026-12-31T12:15:00-05:00",
+   "summary": "What helps U.S. apartment owners in 2027: completions down 32% from their peak, rents up 0.5% year over year in November, and owning costing about $837 a month more than renting. What doesn't: Census rental vacancy at 7.6%, renter households essentially flat against 317,000 more vacant rentals, and starts up 28% from their low.",
+   "headline": "What helps apartment owners in 2027, and what doesn't.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-31/option-2-us-2027-tailwinds-headwinds.png",
+   "alt": "Animated two-column infographic of tailwinds (falling deliveries, rents positive again, owning costs more) and headwinds (7.6% rental vacancy, flat renter demand, starts up 28%) for U.S. apartments in 2027."
   },
   {
    "date": "2026-12-30",
