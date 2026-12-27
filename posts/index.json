@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T00:11:54+00:00",
+ "updated": "2026-12-27T05:32:33+00:00",
  "posts": [
+  {
+   "date": "2027-01-01",
+   "order": 1,
+   "slot": "National",
+   "sourceName": "Apartment List; U.S. Census Bureau; Walsh Equity analysis",
+   "publishAt": "2027-01-01T12:15:00-05:00",
+   "summary": "In 2026, Apartment List's national vacancy index peaked at 7.3% in February and rent growth bottomed at -1.6% in April. Units under construction bottomed in May, starts passed completions in August, and rents turned positive in October, reaching +0.5% in November with vacancy at 6.9%. A third of properties still offered concessions.",
+   "headline": "2026 was the year the apartment market turned.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2027-01-01/option-2-us-2026-timeline.png",
+   "alt": "Animated 2026 timeline of the U.S. apartment market: vacancy peaks at 7.3% in February, rent growth bottoms at -1.6% in April, units under construction bottom in May, starts pass completions in August, Census rental vacancy hits 7.6% in Q3, rents turn positive in October, and rents are up 0.5% in November."
+  },
   {
    "date": "2026-12-30",
    "order": 1,
@@ -11,6 +22,17 @@
    "headline": "Renting the typical apartment saves $837 a month.",
    "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-30/option-2-us-own-vs-rent-infographic.png",
    "alt": "Animated infographic of an apartment building at $1,375 a month in median rent beside a house at $2,212 a month in mortgage payment, with bars showing the $837 gap and regional gaps: Northeast $1,016, Midwest $491, South $617, West $1,432."
+  },
+  {
+   "date": "2026-12-29",
+   "order": 1,
+   "slot": "National",
+   "sourceName": "U.S. Census Bureau Housing Vacancy Survey; Walsh Equity analysis",
+   "publishAt": "2026-12-29T12:15:00-05:00",
+   "summary": "U.S. renter households were essentially flat over the year to Q3 2026, up about 70,000 to 46.25 million, within the survey's margin of error, while vacant units for rent rose 317,000. Rental vacancy reached 7.6%, the highest since early 2014.",
+   "headline": "Rental vacancy rose most in the Northeast and the West.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-29/option-2-us-rental-vacancy-slope.png",
+   "alt": "Animated slope chart of Census rental vacancy, Q3 2025 to Q3 2026: U.S. 7.1% to 7.6%, Northeast 5.0% to 6.2%, Midwest 6.4% to 7.1%, South 9.1% to 9.2%, West 6.0% to 6.7%, with significant rises highlighted."
   },
   {
    "date": "2026-12-27",
