@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T00:06:35+00:00",
+ "updated": "2026-12-27T00:11:54+00:00",
  "posts": [
+  {
+   "date": "2026-12-30",
+   "order": 1,
+   "slot": "National",
+   "sourceName": "National Association of Realtors; Freddie Mac; Apartment List; Walsh Equity analysis",
+   "publishAt": "2026-12-30T12:15:00-05:00",
+   "summary": "With 20% down and a 7.15% 30-year rate, principal and interest on the November 2026 median existing home ($409,400) come to about $2,212 a month, $837 more than the $1,375 median apartment rent. The gap was $642 a year ago and is widest in the West at $1,432.",
+   "headline": "Renting the typical apartment saves $837 a month.",
+   "image": "https://raw.githubusercontent.com/walshequity/social/main/posts/2026-12-30/option-2-us-own-vs-rent-infographic.png",
+   "alt": "Animated infographic of an apartment building at $1,375 a month in median rent beside a house at $2,212 a month in mortgage payment, with bars showing the $837 gap and regional gaps: Northeast $1,016, Midwest $491, South $617, West $1,432."
+  },
   {
    "date": "2026-12-27",
    "order": 1,
